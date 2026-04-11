@@ -23,3 +23,6 @@ kibana/
 *.pfx
 secrets/
 credentials/
+
+data/documents.json
+data/cybersecurity_threat_detection_logs.csv
