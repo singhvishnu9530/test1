@@ -1,0 +1,11 @@
+pandas
+numpy 
+matplotlib
+seaborn
+langchain-elasticsearch
+python-dotenv
+langchain 
+langgraph 
+langsmith 
+streamlit 
+tavily-python 

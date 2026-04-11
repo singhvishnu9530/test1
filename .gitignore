@@ -1,0 +1,25 @@
+# Ignore Python virtual environments
+venv/
+.env
+*.env
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Elastic-related folders
+elastic/
+elasticsearch/
+kibana/
+
+# Ignore OS and editor files
+.DS_Store
+*.swp
+
+# Ignore credentials and secrets
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
